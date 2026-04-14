@@ -1,0 +1,30 @@
+{
+  "name": "dingtalk-docs-scraper",
+  "version": "1.0.0",
+  "description": "A Playwright-based scraper for DingTalk documentation",
+  "type": "module",
+  "main": "src/main.ts",
+  "scripts": {
+    "auth": "tsx src/main.ts --auth-only",
+    "crawl": "tsx src/main.ts",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^25.6.0",
+    "@types/turndown": "^5.0.6",
+    "commander": "^14.0.3",
+    "p-queue": "^9.1.2",
+    "playwright": "^1.59.1",
+    "ts-node": "^10.9.2",
+    "turndown": "^7.2.4",
+    "turndown-plugin-gfm": "^1.0.2",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.4"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0"
+  }
+}

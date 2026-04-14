@@ -1,0 +1,7 @@
+node_modules/
+dist/
+auth.json
+.crawl-state.json
+output/
+.DS_Store
+*.log
